@@ -2,7 +2,8 @@
 
 <h2 align="center">Finalized ER Diagram</h2>
 
-![Airline Reservation System](https://github.com/SharadaShehan/Airline_Reservation_System/assets/107914899/b9dc8606-db11-4165-82fa-6a81fbe38a56)
+![Airline Reservation System (1)](https://github.com/SharadaShehan/Airline_Reservation_System/assets/107914899/bf1abfda-1034-437a-9e75-dff48c128843)
+
 
 
 
