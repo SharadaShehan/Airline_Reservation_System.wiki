@@ -1,8 +1,26 @@
-<h1 align="center">Airline Reservation System</h1>
+<h1 align="center">Logical View of Database</h1>
 
 <h2 align="center">Finalized ER Diagram</h2>
 
 ![Airline Reservation System](https://github.com/SharadaShehan/Airline_Reservation_System/assets/107914899/ca589ae1-4f24-427a-962c-1c474f816d97)
+
+<h2 align="center">Stored Procedures</h2>
+
+![Airline-Reservation-System-Database-Optimization-Techniques-and-Data-Integrity-Measures_page-0002-1](https://github.com/SharadaShehan/Airline_Reservation_System/assets/107914899/a38dc76e-a47b-4bb1-9f2d-e603cd931334)
+
+![Airline-Reservation-System-Database-Optimization-Techniques-and-Data-Integrity-Measures_page-0003-1](https://github.com/SharadaShehan/Airline_Reservation_System/assets/107914899/041000cc-55f5-449c-8798-76013a32fb9c)
+
+![Airline-Reservation-System-Database-Optimization-Techniques-and-Data-Integrity-Measures_page-0004-1](https://github.com/SharadaShehan/Airline_Reservation_System/assets/107914899/5c105f11-2224-426b-9feb-dcbabda8f41b)
+
+<h2 align="center">Optimization Measures</h2>
+
+![Airline-Reservation-System-Database-Optimization-Techniques-and-Data-Integrity-Measures_page-0005-1](https://github.com/SharadaShehan/Airline_Reservation_System/assets/107914899/b5f44aa0-fa49-4f60-b925-764e442ab399)
+
+<h2 align="center">Security Posture</h2>
+
+![Airline-Reservation-System-Database-Optimization-Techniques-and-Data-Integrity-Measures_page-0006-1](https://github.com/SharadaShehan/Airline_Reservation_System/assets/107914899/686bb652-47a2-4300-8f91-c0aa1bdf8399)
+
+<h1 align="center">Frontend Web Pages</h1>
 
 <h2 align="center">Flight Search</h2>
 
